@@ -1,0 +1,94 @@
+
+.maincontainer{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+.firstcontainer,.secondcontainer,.thirdcontainer,.fourthcontainer{
+    display: inline-block;
+    padding: 5px;
+    
+}
+img{
+    width: 300px;
+    height: 500px;
+}
+.pr1,.pr2,.pr3,.pr4{
+    display: inline-block;
+    padding: 5px;
+}
+img{
+    width: 300px;
+    height: 500px;
+}
+.maincontainer2{
+    margin-top: 50px;
+}
+.container3{
+    width: 100%;
+    margin-top: 50px;
+}
+.container3>img{
+    width: 750px;
+}
+.pd{
+    width: 400px;
+}
+.mainblock{
+    width: 100%;
+    padding: 10px;
+    /* border: 2px solid; */
+    /* display: inline-block;
+    justify-content: center;
+    text-align: center;
+    align-items: center; */
+}
+.ps{
+    width: 100%;
+    
+}
+.pd{
+    width: 33%;
+    /* border: 2px solid; */
+    display: inline-block;
+}
+.pd2{
+    width: 33%;
+    /* border: 2px solid; */
+    display: inline-block;
+}
+.item1{
+    width: 30%;
+    display: inline-block;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.item1>img{
+    width: 50px;
+    height: 50px;
+    
+}
+.item1>p{
+    display: inline-block;
+}
+.item2>img{
+    width: 50px;
+    height: 50px;
+}
+.item2>p{
+display: inline-block;
+}
+.pd3{
+    width:33%;
+    /* border: 2px solid; */
+    display: inline-block;
+}
+.pd3>p{
+    width: fit-content;
+    background-color: darkolivegreen;
+    color: white;
+    display: inline-block;
+}
